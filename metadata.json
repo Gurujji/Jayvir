@@ -1,0 +1,6 @@
+{
+  "name": "Jayvir — 3D Profile",
+  "description": "An interactive 3D spatial profile and link hub for Jayvir, Web3 moderator and community manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
